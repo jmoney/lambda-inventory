@@ -76,13 +76,13 @@ brews:
     # Defaults are shown.
     commit_author:
       name: goreleaserbot
-      email: release@jmoney.dev
+      email: release@jmoney.monette.io
 
     commit_msg_template: "Brew formula update for {{ .ProjectName }} version {{ .Tag }}"
 
     folder: Formula
 
-    homepage: "https://jmoney.dev/lambda-inventory"
+    homepage: "https://jmoney.monette.io/lambda-inventory"
 
     description: "Takes inventory of the lambda service in AWS configured by a yaml file."
 
@@ -122,13 +122,13 @@ brews:
     # Defaults are shown.
     commit_author:
       name: goreleaserbot
-      email: release@jmoney.dev
+      email: release@jmoney.monette.io
 
     commit_msg_template: "Brew formula update for {{ .ProjectName }} version {{ .Tag }}"
 
     folder: Formula
 
-    homepage: "https://jmoney.dev/lambda-inventory"
+    homepage: "https://jmoney.monette.io/lambda-inventory"
 
     description: "Takes inventory of the lambda service in AWS configured by a yaml file."
 
